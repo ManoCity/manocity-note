@@ -204,3 +204,20 @@ body.lp{max-width:none;padding:0}
 @media (prefers-reduced-motion: reduce){
   .lp-media video{display:none}
 }
+
+/* v7.2 mobile overflow hardening */
+html,body{overflow-x:clip}
+video{max-width:100%}
+.lp-media,.lp-hero,.lp-band-dark,.lp-final,.lp-marquee{max-width:100%}
+.lp-device{max-width:100%}
+.lp-title,.lp-h2,.lp-lead{overflow-wrap:break-word;min-width:0}
+@media (max-width:640px){
+  .lp-nav{gap:13px;font-size:13px}
+  .lp-header .lp-wrap{padding:0 14px}
+  .lp-hero{padding:44px 0 40px}
+  .lp-cta .lp-btn{flex:1 1 auto}
+  .lp-media .lp-device{padding:18px}
+  .lp-band-dark{padding:44px 0}
+  .lp-section{padding:48px 0 4px}
+  .lp-final{padding:52px 0}
+}
